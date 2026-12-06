@@ -14,7 +14,7 @@ def send_notification(tokens,text):
                     body=text,
                 ),
             )
-            response = messaging.send_multicast(message)
+            response = messaging.send_each_for_multicast(message)
             return response
 
 
